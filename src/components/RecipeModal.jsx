@@ -5,7 +5,7 @@ const RecipeModal = ({recipe,onClose}) => {
 
     const ingredients = [];
     for (let i = 1; i<=20; i++){
-        const ingredient = recipe[`strIngredients${i}`];
+        const ingredient = recipe[`strIngredient${i}`];
         const measure = recipe[`strMeasure${i}`];
         if (ingredient && ingredient.trim() !== "") {
             ingredients.push(`${measure ? measure :" "} ${ingredient}`.trim())
